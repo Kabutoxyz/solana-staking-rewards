@@ -1,0 +1,1 @@
+# solana-staking-rewards\n\nTrack Solana staking rewards, APY calculations, and validator performance\n\n## Usage\n```bash\npython main.py\n```
